@@ -35,6 +35,16 @@ My work focuses on designing and developing autonomous robotic systems, embedded
 
 [View Project](https://github.com/Mahad-Q/rc-car)
 
+**VEX Parking Garage Robot (94% final grade)**
+- Built an autonomous VEX IQ robot in C++ that parks toy cars in a 3D-printed 15-slot garage and retrieves them, as part of a team of four
+- Wrote the navigation code using a gyro for turns and an optical sensor to find coloured floor markers
+- Programmed the main parking and retrieval sequence and the car size menu
+- Assembled the robot, including a 3D-printed rack and pinion lift
+
+<img width="400" alt="VEX parking garage robot carrying a toy truck on its lift" src="images/vex-parking-garage.jpg" />
+
+[View Project](https://github.com/Mahad-Q/vex-parking-garage)
+
 ### 2. Data Analytics & API Integration
 
 **Canadian Banking Data Integration**
