@@ -1,33 +1,36 @@
 # Mahad Qureshi
-### Mechatronics Engineering | Autonomous Systems | Hardware & Software | Data Analytics
+### Mechatronics Engineering | Autonomous Robotics | Embedded Systems | CAD
 
-I'm a first year Mechatronics Engineering student at the University of Waterloo interested in developing systems that integrate mechanical engineering, electronics, software, and data.
+I'm a first-year Mechatronics Engineering student at the University of Waterloo. I build robots, and I like working on every part of them: the mechanical design, the electronics and the code.
 
-My work focuses on designing and developing autonomous robotic systems, embedded hardware, software applications, and data-driven solutions. I enjoy working across the entire development process, from initial design and prototyping to programming, testing, and implementation. As a first-year student, I'm highly motivated to expand my knowledge beyond the classroom through independent learning, hands-on projects, and exploring new technologies. I actively seek opportunities to challenge myself, develop new technical skills, and turn ideas into practical solutions.
+This year I've programmed an autonomous parking robot in C++, built an ESP32 rover, laid out a power supply PCB in Altium and modelled mechanical assemblies in SolidWorks. Next, I'm working toward robots that can sense and navigate on their own.
 
 ---
 
 ## Technical Interests
 
-- **Autonomous Robotic Systems:** Robotics, automation, motor control, autonomous navigation, mechanical systems.
-- **Hardware & Electronics:** PCB design, circuit development, microcontrollers, embedded systems, prototyping.
-- **Software Development:** C++, Python, SQL, firmware development, API integration, data structures and algorithms.
-- **Data Analytics:** Data processing, external API integration, financial data, data analysis and visualization.
+- **Autonomous Robotics:** navigation, sensor-based control, legged robots and simulation
+- **Embedded Systems:** microcontroller firmware, motor control and reading sensors
+- **Electronics & PCB Design:** power supplies, schematics and board layout
+- **Mechanical Design:** mechanisms, moving assemblies and 3D-printed parts
+- **Software & Data:** APIs, databases and automated testing
 
 ## Technical Skills
 
 | Category | Technologies & Tools |
 |---|---|
-| Programming | C++, Python, SQLite, Flask, Git/Github, VS Code, Virtual Envrionments |
-| Hardware/Electrical | ESP32, Arduino, Microcontrollers, Altium Designer |
-| CAD & Mechanical Design | SolidWorks, AutoCAD, Soldering, 3D Printing |
+| Programming | C++, Python, SQL (SQLite) |
+| Software Tools | Flask, REST APIs, Git/GitHub, VS Code, PlatformIO, Virtual Environments |
+| Embedded & Robotics | ESP32, Arduino, VEX IQ, PWM Motor Control, Bluetooth Controllers, Gyro, Optical and Distance Sensors |
+| Electronics & PCB | Altium Designer, Schematic Design, PCB Layout & Routing, DC-DC Converters, Component Selection, Soldering |
+| CAD & Mechanical | SolidWorks (Parts, Assemblies, Mates), AutoCAD, 3D Printing |
 
 ---
 
 ## Featured Projects
 
 ### 1. Autonomous Robotic Systems
-**RC Car – Wireless Control System (IN PROGRESS) **
+**RC Car – Wireless Control System (In Progress)**
 - Developing an ESP32-based wireless vehicle control system.
 - Implemented Bluetooth controller communication.
 - Developed motor control and differential steering functionality
@@ -47,7 +50,7 @@ My work focuses on designing and developing autonomous robotic systems, embedded
 
 ### 2. Data Analytics & API Integration
 
-**Canadian Banking Data Integration**
+**Canadian Exchange Rate API**
 - Built a REST API that pulls 960+ days of USD/CAD exchange rate data from the Bank of Canada’s public API, cleans it, and stores it in SQLite
 - Implemented endpoints for latest rate, date-range queries, and summary statistics (average, min, max, percent change) with input validation and 400/404 error handling
 - Wrote automated tests covering data cleaning, endpoints, and error cases
@@ -57,15 +60,15 @@ My work focuses on designing and developing autonomous robotic systems, embedded
 ### 3. Hardware & Electronics
 
 **PCB Design - UW Midnight Sun Hardware Member**
-- Worked on DC-DC buck converter schematic and PCB design 
-- Selected electronic components using datasheets and electrical specifications on DigiKey
-- Analyzed Data sheets for components and implemented designs on Altium
+- Designed a DC-DC buck converter that steps 10–15 V down to 5 V at 1 A
+- Selected the converter IC, inductor, capacitors and resistors on DigiKey using their datasheets
+- Drew the schematic and routed a two-layer PCB in Altium Designer, finishing with zero design rule errors
 
-<img width="1456" height="692" alt="image" src="https://github.com/user-attachments/assets/fa17be8e-6513-48ec-bd6a-f2568bde46e8" />
+<img width="1456" height="692" alt="3D view of the buck converter PCB" src="https://github.com/user-attachments/assets/fa17be8e-6513-48ec-bd6a-f2568bde46e8" />
 
-<img width="1563" height="552" alt="image" src="https://github.com/user-attachments/assets/86c7757a-2177-4eb0-a012-852f4837dccf" />
+<img width="1563" height="552" alt="Buck converter PCB layout in Altium" src="https://github.com/user-attachments/assets/86c7757a-2177-4eb0-a012-852f4837dccf" />
 
-<img width="1077" height="517" alt="image" src="https://github.com/user-attachments/assets/da8f222f-2978-4567-b8a4-149621158a0a" />
+<img width="1077" height="517" alt="Buck converter schematic" src="https://github.com/user-attachments/assets/da8f222f-2978-4567-b8a4-149621158a0a" />
 
 ### 4. CAD & Mechanical Design
 
@@ -93,17 +96,17 @@ My work focuses on designing and developing autonomous robotic systems, embedded
 
 ## Currently Learning
 
-- Data Structures & Algorithms
-- Machine Learning Basics and AI
-- PCB Design & Hardware Development
-- Robotics and Autonomous Control
-- Data Analytics and API Development
+- ROS 2, Gazebo and URDF modelling, for a six-legged robot I'm starting in simulation
+- Linux
+- Servo steering and 3D-printed chassis design for my RC car
+- Data structures and algorithms
+- Machine learning basics
 
 ---
 
 ## Connect With Me
 
 - **GitHub:** [github.com/Mahad-Q](https://github.com/Mahad-Q)
-- **LinkedIn:** [https://www.linkedin.com/in/mahad-qureshi-580981290/]
-- **Email:** [m48qures@uwaterloo.ca]
+- **LinkedIn:** [linkedin.com/in/mahad-qureshi-580981290](https://www.linkedin.com/in/mahad-qureshi-580981290/)
+- **Email:** [m48qures@uwaterloo.ca](mailto:m48qures@uwaterloo.ca)
 
