@@ -67,6 +67,26 @@ My work focuses on designing and developing autonomous robotic systems, embedded
 
 <img width="1077" height="517" alt="image" src="https://github.com/user-attachments/assets/da8f222f-2978-4567-b8a4-149621158a0a" />
 
+### 4. CAD & Mechanical Design
+
+**Mechanical Can Crusher (SolidWorks)**
+- Modelled a lever-driven can crusher from my own concept sketch: frame, crushing block, levers, links and pins
+- Mated the assembly so it moves: pulling the levers down slides the block along slots in the frame to crush the can
+- Used a slot mate and a limit distance mate to keep the block within its real range of travel
+
+| Before | After |
+|:---:|:---:|
+| <img width="400" alt="Can crusher with levers up and a full-height can inside the see-through frame" src="images/cad/can-crusher-open.png" /> | <img width="400" alt="Can crusher with levers pulled down and the can crushed" src="images/cad/can-crusher-crushed.png" /> |
+
+**Keychain Assembly (SolidWorks)**
+- Modelled the plates, spacer and keyring connector in 3003 aluminum, then assembled them with a spur gear, keyring and M4 countersunk screws
+- Designed a basketball charm as a custom accessory
+
+| CAD model | Physical part |
+|:---:|:---:|
+| <img width="400" alt="SolidWorks model of the keychain with a purple gear and basketball charm" src="images/cad/keychain-render.png" /> | <img width="400" alt="Physical aluminum keychain with a purple gear" src="images/cad/keychain-photo.jpg" /> |
+
+[View All CAD Designs](cad/README.md)
 
 ---
 
